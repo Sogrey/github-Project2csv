@@ -1,0 +1,640 @@
+Title	URL	Assignees	Status	Priority	Estimate	Size	Iteration
+说说Python常见的列表推导式？	https://github.com/Sogrey/AI-QA/issues/38		Python基础				
+说说except 的作用和用法？	https://github.com/Sogrey/AI-QA/issues/41		Python基础				
+在 except 中 return 后还会不会执行 finally 中的代码？怎么抛出自定义异常？	https://github.com/Sogrey/AI-QA/issues/42		Python基础				
+说说map与reduce函数？	https://github.com/Sogrey/AI-QA/issues/39		Python基础				
+说说hasattr() getattr() setattr() 函数使用详解？	https://github.com/Sogrey/AI-QA/issues/40		Python基础				
+说说你知道的列表去重的所有方式？	https://github.com/Sogrey/AI-QA/issues/37		Python基础				
+说说反转列表的方法？	https://github.com/Sogrey/AI-QA/issues/32		Python基础				
+说说函数调用参数的传递方式是值传递还是引用传递？	https://github.com/Sogrey/AI-QA/issues/35		Python基础				
+说说对缺省参数的理解？	https://github.com/Sogrey/AI-QA/issues/36		Python基础				
+说说元组转为字典的方法？	https://github.com/Sogrey/AI-QA/issues/33		Python基础				
+说说__init__.py 文件的作用以及意义？	https://github.com/Sogrey/AI-QA/issues/34		Python基础				
+说说遍历字典的方法？	https://github.com/Sogrey/AI-QA/issues/31		Python基础				
+说说Python内存管理？	https://github.com/Sogrey/AI-QA/issues/23		Python基础				
+说说Python 中的is和==区别？	https://github.com/Sogrey/AI-QA/issues/29		Python基础				
+说说gbk和utf8的区别？	https://github.com/Sogrey/AI-QA/issues/30		Python基础				
+说说Python中try else 与finally区别？	https://github.com/Sogrey/AI-QA/issues/27		Python基础				
+说说什么是猴子补丁？	https://github.com/Sogrey/AI-QA/issues/28		Python基础				
+说说点积和矩阵相乘的区别？	https://github.com/Sogrey/AI-QA/issues/25		Python基础				
+说说Python中错误和异常处理？	https://github.com/Sogrey/AI-QA/issues/26		Python基础				
+说说Python中类方法和静态方法的区别？	https://github.com/Sogrey/AI-QA/issues/24		Python基础				
+说说什么是断言？	https://github.com/Sogrey/AI-QA/issues/43		Python基础				
+说说Python是如何进行类型转换的？	https://github.com/Sogrey/AI-QA/issues/45		Python基础				
+说说提高Python运行效率的方法？	https://github.com/Sogrey/AI-QA/issues/46		Python基础				
+说说Python中any()和all()方法？	https://github.com/Sogrey/AI-QA/issues/47		Python基础				
+说说Python中什么元素为假？	https://github.com/Sogrey/AI-QA/issues/48		Python基础				
+说说什么是解释性语言，什么是编译性语言？	https://github.com/Sogrey/AI-QA/issues/1		Python基础				
+说说Python程序运行过程？	https://github.com/Sogrey/AI-QA/issues/2		Python基础				
+说说Python的作用域？	https://github.com/Sogrey/AI-QA/issues/3		Python基础				
+说说Python的数据结构？	https://github.com/Sogrey/AI-QA/issues/4		Python基础				
+说说Python中可变与不可变类型？	https://github.com/Sogrey/AI-QA/issues/5		Python基础				
+说说进程与线程？	https://github.com/Sogrey/AI-QA/issues/6		Python基础				
+说说Python中的多线程？	https://github.com/Sogrey/AI-QA/issues/7		Python基础				
+说说Python中的多进程？	https://github.com/Sogrey/AI-QA/issues/8		Python基础				
+说说Python互斥锁与死锁？	https://github.com/Sogrey/AI-QA/issues/9		Python基础				
+说说Lambda？	https://github.com/Sogrey/AI-QA/issues/10		Python基础				
+说说Python的深拷贝与浅拷贝？	https://github.com/Sogrey/AI-QA/issues/11		Python基础				
+说说Python多线程是否能用多个CPU，为什么？	https://github.com/Sogrey/AI-QA/issues/12		Python基础				
+说说Python垃圾回收机制？	https://github.com/Sogrey/AI-QA/issues/13		Python基础				
+说说Python里的生成器？	https://github.com/Sogrey/AI-QA/issues/14		Python基础				
+说说迭代器与生成器的区别？	https://github.com/Sogrey/AI-QA/issues/15		Python基础				
+说说Python 列表的 del，remove和 pop 等用法和区别？	https://github.com/Sogrey/AI-QA/issues/16		Python基础				
+说说什么是闭包？	https://github.com/Sogrey/AI-QA/issues/17		Python基础				
+说说Python装饰器？（这个解释的很详细！）	https://github.com/Sogrey/AI-QA/issues/18		Python基础				
+说说Python中yeild和return的区别？	https://github.com/Sogrey/AI-QA/issues/19		Python基础				
+说说Python中set的底层实现？	https://github.com/Sogrey/AI-QA/issues/20		Python基础				
+说说Python中字典与set区别？	https://github.com/Sogrey/AI-QA/issues/21		Python基础				
+说说Python中__init__和__new__和__call__的区别？	https://github.com/Sogrey/AI-QA/issues/22		Python基础				
+说说你项目中怎么选择开发平台的？	https://github.com/Sogrey/AI-QA/issues/49		基础理论				
+说说你怎么进行超参数调优的？	https://github.com/Sogrey/AI-QA/issues/50		基础理论				
+说说为什么需要Batch Size？	https://github.com/Sogrey/AI-QA/issues/51		基础理论				
+说说归一化的目的？	https://github.com/Sogrey/AI-QA/issues/52		基础理论				
+说说局部最优与全局最优？	https://github.com/Sogrey/AI-QA/issues/53		基础理论				
+说说监督学习与非监督学习的区别？	https://github.com/Sogrey/AI-QA/issues/54		基础理论				
+说说监督学习有哪些步骤？	https://github.com/Sogrey/AI-QA/issues/55		基础理论				
+说说为什么神经网络越来越深？	https://github.com/Sogrey/AI-QA/issues/56		基础理论				
+说说神经网络变深的意义？	https://github.com/Sogrey/AI-QA/issues/57		基础理论				
+说说为什么深度神经网络较浅层网络难以训练？	https://github.com/Sogrey/AI-QA/issues/58		基础理论				
+说说超参数搜索过程？	https://github.com/Sogrey/AI-QA/issues/59		基础理论				
+说说什么是模型微调Fine tuning？	https://github.com/Sogrey/AI-QA/issues/60		基础理论				
+说说Fine tuning时是否会更新网络参数，为什么？	https://github.com/Sogrey/AI-QA/issues/61		基础理论				
+说说Fine tuning模型有哪些方法？	https://github.com/Sogrey/AI-QA/issues/62		基础理论				
+说说误差、噪声、偏差、方差的区别与联系？	https://github.com/Sogrey/AI-QA/issues/63		基础理论				
+说说熵是什么？	https://github.com/Sogrey/AI-QA/issues/64		基础理论				
+说说梯度消失、爆炸的解决方案？	https://github.com/Sogrey/AI-QA/issues/65		基础理论				
+说说深度学习为什么不用二阶优化？	https://github.com/Sogrey/AI-QA/issues/66		基础理论				
+说说什么是TOP5错误率？	https://github.com/Sogrey/AI-QA/issues/67		基础理论				
+目前AI大模型主流的开源体系有哪些？	https://github.com/Sogrey/AI-QA/issues/495		基础理论				
+大模型 LLM 的训练目标是什么？	https://github.com/Sogrey/AI-QA/issues/496		基础理论				
+涌现能力是啥原因？	https://github.com/Sogrey/AI-QA/issues/497		基础理论				
+为何现在的大模型大部分是 Decoder-only 结构？	https://github.com/Sogrey/AI-QA/issues/498		基础理论				
+简单介绍一下大模型【LLMs】	https://github.com/Sogrey/AI-QA/issues/499		基础理论				
+大模型【LLMs】后面跟的 175B、60B、540B 等指什么？	https://github.com/Sogrey/AI-QA/issues/500		基础理论				
+大模型【LLMs】具有什么优点？	https://github.com/Sogrey/AI-QA/issues/501		基础理论				
+大模型【LLMs】具有什么缺点？	https://github.com/Sogrey/AI-QA/issues/502		基础理论				
+大模型【LLMs】主要的应用领域有哪些？	https://github.com/Sogrey/AI-QA/issues/503		基础理论				
+大模型【LLMs】如何进行评估与优化？	https://github.com/Sogrey/AI-QA/issues/504		基础理论				
+prefix Decoder 和 causal Decoder 和 Encoder-Decoder 区别是什么？	https://github.com/Sogrey/AI-QA/issues/505		基础理论				
+什么是生成式大模型？	https://github.com/Sogrey/AI-QA/issues/506		基础理论				
+大模型是怎么让生成的文本丰富而不单调的呢？	https://github.com/Sogrey/AI-QA/issues/507		基础理论				
+什么是 LLMs 复读机问题？	https://github.com/Sogrey/AI-QA/issues/508		基础理论				
+为什么会出现 LLMs 复读机问题？	https://github.com/Sogrey/AI-QA/issues/509		基础理论				
+如何缓解 LLMs 复读机问题？	https://github.com/Sogrey/AI-QA/issues/510		基础理论				
+lama 输入句子长度理论上可以无限长吗？	https://github.com/Sogrey/AI-QA/issues/511		基础理论				
+什么情况用 Bert 模型，什么情况用 LLaMA、ChatGLM 类大模型？	https://github.com/Sogrey/AI-QA/issues/512		基础理论				
+各个专业领域是否需要各自的大模型来服务？	https://github.com/Sogrey/AI-QA/issues/513		基础理论				
+如何让大模型处理更长的文本？	https://github.com/Sogrey/AI-QA/issues/514		基础理论				
+说说常用的分类算法，以及各自的优缺点？	https://github.com/Sogrey/AI-QA/issues/68		分类与聚类				
+说说为什么正确率有时不能有效评估分类算法？	https://github.com/Sogrey/AI-QA/issues/69		分类与聚类				
+说说什么样的分类器最好？	https://github.com/Sogrey/AI-QA/issues/70		分类与聚类				
+说说聚类算法有哪些衡量标准？	https://github.com/Sogrey/AI-QA/issues/71		分类与聚类				
+（选看）各聚类算法性能比较汇总	https://github.com/Sogrey/AI-QA/issues/72		分类与聚类				
+说说什么是聚类，你知道哪些聚类算法？	https://github.com/Sogrey/AI-QA/issues/73		分类与聚类				
+具体展开介绍你知道的聚类算法？	https://github.com/Sogrey/AI-QA/issues/74		分类与聚类				
+说说K-Means聚类算法流程？	https://github.com/Sogrey/AI-QA/issues/75		分类与聚类				
+说说K-Means聚类算法如何调优？	https://github.com/Sogrey/AI-QA/issues/76		分类与聚类				
+说说K-Means聚类算法如何选择初始点？	https://github.com/Sogrey/AI-QA/issues/77		分类与聚类				
+说说K-Means聚类聚的是特征还是样本？	https://github.com/Sogrey/AI-QA/issues/78		分类与聚类				
+说说K-Means聚类的特征距离是如何计算的？	https://github.com/Sogrey/AI-QA/issues/79		分类与聚类				
+说说聚类与分类的区别？	https://github.com/Sogrey/AI-QA/issues/80		分类与聚类				
+手撕K-Means聚类	https://github.com/Sogrey/AI-QA/issues/81		分类与聚类				
+说说怎样避免维数灾难？	https://github.com/Sogrey/AI-QA/issues/82		降维				
+说说降维的必要性？	https://github.com/Sogrey/AI-QA/issues/83		降维				
+说说降维有什么意义？	https://github.com/Sogrey/AI-QA/issues/84		降维				
+说说PCA主成分分析？	https://github.com/Sogrey/AI-QA/issues/85		降维				
+说说PCA核心思想？	https://github.com/Sogrey/AI-QA/issues/86		降维				
+说说如何得到包含最大差异性的主成分方向？	https://github.com/Sogrey/AI-QA/issues/87		降维				
+说说特征值分解矩阵？	https://github.com/Sogrey/AI-QA/issues/88		降维				
+说说SVD分解矩阵？	https://github.com/Sogrey/AI-QA/issues/89		降维				
+说说PCA算法流程总结？	https://github.com/Sogrey/AI-QA/issues/90		降维				
+图解PCA核心思想	https://github.com/Sogrey/AI-QA/issues/91		降维				
+说说PCA降维之后的维度怎么确定？	https://github.com/Sogrey/AI-QA/issues/92		降维				
+说说PCA有什么优缺点？	https://github.com/Sogrey/AI-QA/issues/93		降维				
+推导PCA	https://github.com/Sogrey/AI-QA/issues/94		降维				
+说说线性判别分析LDA？	https://github.com/Sogrey/AI-QA/issues/95		降维				
+说说线性判别分析LDA核心思想？	https://github.com/Sogrey/AI-QA/issues/96		降维				
+图解LDA核心思想？	https://github.com/Sogrey/AI-QA/issues/97		降维				
+说说LDA算法流程？	https://github.com/Sogrey/AI-QA/issues/98		降维				
+说说LDA的优缺点？	https://github.com/Sogrey/AI-QA/issues/99		降维				
+说说PCA和LDA的区别？	https://github.com/Sogrey/AI-QA/issues/100		降维				
+介绍下SVM？	https://github.com/Sogrey/AI-QA/issues/101		支持向量机SVM				
+推导下SVM？	https://github.com/Sogrey/AI-QA/issues/102		支持向量机SVM				
+说说SVM能解决哪些问题？	https://github.com/Sogrey/AI-QA/issues/103		支持向量机SVM				
+说说SVM核函数特点与作用？	https://github.com/Sogrey/AI-QA/issues/104		支持向量机SVM				
+说说SVM有什么主要特点？	https://github.com/Sogrey/AI-QA/issues/105		支持向量机SVM				
+说说SVM优缺点？	https://github.com/Sogrey/AI-QA/issues/106		支持向量机SVM				
+说说SVM为什么引入对偶问题？	https://github.com/Sogrey/AI-QA/issues/107		支持向量机SVM				
+说说SVM中你知道的核函数有以及表达式？	https://github.com/Sogrey/AI-QA/issues/108		支持向量机SVM				
+说说如何理解SVM中的对偶问题？	https://github.com/Sogrey/AI-QA/issues/109		支持向量机SVM				
+说说逻辑回归与SVM有什么区别？	https://github.com/Sogrey/AI-QA/issues/110		支持向量机SVM				
+说说如果特征比较多，用LR还是SVM？	https://github.com/Sogrey/AI-QA/issues/111		支持向量机SVM				
+说说SVM是否可以用随机梯度下降？	https://github.com/Sogrey/AI-QA/issues/112		支持向量机SVM				
+说说为什么SVM对缺失数据敏感？	https://github.com/Sogrey/AI-QA/issues/113		支持向量机SVM				
+说说SVM怎么防止过拟合？	https://github.com/Sogrey/AI-QA/issues/114		支持向量机SVM				
+说说先验概率与后验概率？	https://github.com/Sogrey/AI-QA/issues/115		贝叶斯				
+说说极大似然估计的原理？	https://github.com/Sogrey/AI-QA/issues/116		贝叶斯				
+图解极大似然估计	https://github.com/Sogrey/AI-QA/issues/117		贝叶斯				
+说说朴素贝叶斯？	https://github.com/Sogrey/AI-QA/issues/118		贝叶斯				
+说说朴素贝叶斯有什么优缺点？	https://github.com/Sogrey/AI-QA/issues/119		贝叶斯				
+说说贝叶斯公式？	https://github.com/Sogrey/AI-QA/issues/120		贝叶斯				
+说说贝叶斯公式的基本原理？	https://github.com/Sogrey/AI-QA/issues/121		贝叶斯				
+说说朴素贝叶斯分类器？	https://github.com/Sogrey/AI-QA/issues/122		贝叶斯				
+说说怎么理解朴素贝叶斯的“朴素”？	https://github.com/Sogrey/AI-QA/issues/123		贝叶斯				
+说说什么是拉普拉斯平滑法?	https://github.com/Sogrey/AI-QA/issues/124		贝叶斯				
+说说朴素贝叶斯中有没有超参数可以调?	https://github.com/Sogrey/AI-QA/issues/125		贝叶斯				
+说说朴素贝叶斯中有什么具体应用?	https://github.com/Sogrey/AI-QA/issues/126		贝叶斯				
+说说朴素贝叶斯是否对异常值敏感?	https://github.com/Sogrey/AI-QA/issues/127		贝叶斯				
+了解半朴素贝叶斯分类器吗?	https://github.com/Sogrey/AI-QA/issues/128		贝叶斯				
+举例理解朴素贝叶斯分类器（最浅显易懂的经典案例）	https://github.com/Sogrey/AI-QA/issues/129		贝叶斯				
+说说决策树？	https://github.com/Sogrey/AI-QA/issues/130		决策树				
+说说决策树原理？	https://github.com/Sogrey/AI-QA/issues/131		决策树				
+说说决策树的划分标准？	https://github.com/Sogrey/AI-QA/issues/132		决策树				
+说说信息增益？	https://github.com/Sogrey/AI-QA/issues/133		决策树				
+说说树模型怎么判断叶子节点是否要分裂？	https://github.com/Sogrey/AI-QA/issues/134		决策树				
+说说ID3和C4.5的区别？	https://github.com/Sogrey/AI-QA/issues/135		决策树				
+说说决策树有哪些要素？	https://github.com/Sogrey/AI-QA/issues/136		决策树				
+说说决策树中剪枝的作用？	https://github.com/Sogrey/AI-QA/issues/137		决策树				
+说说剪枝有哪些策略？	https://github.com/Sogrey/AI-QA/issues/138		决策树				
+说说剪枝中的预剪枝与后剪枝？	https://github.com/Sogrey/AI-QA/issues/139		决策树				
+说说预剪枝与后剪枝优缺点？	https://github.com/Sogrey/AI-QA/issues/140		决策树				
+说说树模型怎么处理离散特征？	https://github.com/Sogrey/AI-QA/issues/141		决策树				
+说说决策树需要进行归一化吗？	https://github.com/Sogrey/AI-QA/issues/142		决策树				
+说说决策树优缺点？	https://github.com/Sogrey/AI-QA/issues/143		决策树				
+说说决策树过拟合原因与解决办法？	https://github.com/Sogrey/AI-QA/issues/144		决策树				
+说说决策树与逻辑回归的区别？	https://github.com/Sogrey/AI-QA/issues/145		决策树				
+说说决策树中的损失函数？	https://github.com/Sogrey/AI-QA/issues/146		决策树				
+说说决策树算法流程？	https://github.com/Sogrey/AI-QA/issues/147		决策树				
+说说KNN是什么？	https://github.com/Sogrey/AI-QA/issues/148		KNN				
+说说KNN有哪些要素？	https://github.com/Sogrey/AI-QA/issues/149		KNN				
+说说KNN的K值怎么选？	https://github.com/Sogrey/AI-QA/issues/150		KNN				
+说说KNN数据是否需要归一化？	https://github.com/Sogrey/AI-QA/issues/151		KNN				
+说说欧式距离与曼哈顿距离，KNN用什么？	https://github.com/Sogrey/AI-QA/issues/152		KNN				
+说说K值设置过大有什么影响？	https://github.com/Sogrey/AI-QA/issues/153		KNN				
+说说KNN的优缺点？	https://github.com/Sogrey/AI-QA/issues/154		KNN				
+说说集成学习方法有哪些？	https://github.com/Sogrey/AI-QA/issues/155		Boosting&Bagging				
+说说Boosting算法？	https://github.com/Sogrey/AI-QA/issues/156		Boosting&Bagging				
+说说Bagging算法？	https://github.com/Sogrey/AI-QA/issues/157		Boosting&Bagging				
+介绍下AdaBoost、GBDT、XGboost、LightGBM、RF算法？	https://github.com/Sogrey/AI-QA/issues/158		Boosting&Bagging				
+说说Adaboost的优缺点？	https://github.com/Sogrey/AI-QA/issues/159		Boosting&Bagging				
+说说LightGBM与XGBoost的区别？	https://github.com/Sogrey/AI-QA/issues/160		Boosting&Bagging				
+说说XGBoost、GBDT的区别？	https://github.com/Sogrey/AI-QA/issues/161		Boosting&Bagging				
+说说XGBoost的block结构？	https://github.com/Sogrey/AI-QA/issues/162		Boosting&Bagging				
+说说随机森林与GBDT区别？	https://github.com/Sogrey/AI-QA/issues/163		Boosting&Bagging				
+说说GBDT是否适合于处理大规模的ID特征？	https://github.com/Sogrey/AI-QA/issues/164		Boosting&Bagging				
+说说GBDT算法步骤？	https://github.com/Sogrey/AI-QA/issues/165		Boosting&Bagging				
+说说GBDT为什么使用决策树作为基学习器？	https://github.com/Sogrey/AI-QA/issues/166		Boosting&Bagging				
+说说GBDT的G梯度的向量长度为多少？	https://github.com/Sogrey/AI-QA/issues/167		Boosting&Bagging				
+说说LightGBM的直方图排序后会比XGBoost的效果差吗？	https://github.com/Sogrey/AI-QA/issues/168		Boosting&Bagging				
+说说XGBoost正则化项和什么有关？	https://github.com/Sogrey/AI-QA/issues/169		Boosting&Bagging				
+说说XGBoost缺失值处理方法？	https://github.com/Sogrey/AI-QA/issues/170		Boosting&Bagging				
+说说为什么XGBoost要二阶展开？	https://github.com/Sogrey/AI-QA/issues/171		Boosting&Bagging				
+说说XGBoost如果损失函数没有二阶导怎么处理？	https://github.com/Sogrey/AI-QA/issues/172		Boosting&Bagging				
+说说随机森林是什么随机？	https://github.com/Sogrey/AI-QA/issues/173		Boosting&Bagging				
+说说Bootstrap？	https://github.com/Sogrey/AI-QA/issues/174		Boosting&Bagging				
+说说线性回归？	https://github.com/Sogrey/AI-QA/issues/175		回归				
+说说独立同分布？	https://github.com/Sogrey/AI-QA/issues/176		回归				
+推导线性回归？	https://github.com/Sogrey/AI-QA/issues/177		回归				
+说说线性回归优缺点？	https://github.com/Sogrey/AI-QA/issues/178		回归				
+说说逻辑回归？	https://github.com/Sogrey/AI-QA/issues/179		回归				
+推导逻辑回归？	https://github.com/Sogrey/AI-QA/issues/180		回归				
+说说逻辑回归的优缺点？	https://github.com/Sogrey/AI-QA/issues/181		回归				
+说说回归与分类的区别？	https://github.com/Sogrey/AI-QA/issues/182		回归				
+说说逻辑回归中是否需要特征归一化？	https://github.com/Sogrey/AI-QA/issues/183		回归				
+说说如何优化逻辑回归性能？	https://github.com/Sogrey/AI-QA/issues/184		回归				
+说说逻辑回归的特征离散化？	https://github.com/Sogrey/AI-QA/issues/185		回归				
+说说最小二乘法在什么条件下与极大似然估计等价？	https://github.com/Sogrey/AI-QA/issues/186		回归				
+说说逻辑回归可以将参数初始化为0吗？	https://github.com/Sogrey/AI-QA/issues/187		回归				
+说说逻辑回归为什么不用平方损失函数？	https://github.com/Sogrey/AI-QA/issues/188		回归				
+说说逻辑回归与线性回归关系？	https://github.com/Sogrey/AI-QA/issues/189		回归				
+说说代价函数的作用？	https://github.com/Sogrey/AI-QA/issues/190		代价函数与损失函数				
+说说代价函数为什么要非负？	https://github.com/Sogrey/AI-QA/issues/191		代价函数与损失函数				
+说说你知道的代价函数？	https://github.com/Sogrey/AI-QA/issues/192		代价函数与损失函数				
+说说损失函数是什么？	https://github.com/Sogrey/AI-QA/issues/193		代价函数与损失函数				
+说说损失函数作用？	https://github.com/Sogrey/AI-QA/issues/194		代价函数与损失函数				
+说说你知道的损失函数？	https://github.com/Sogrey/AI-QA/issues/195		代价函数与损失函数				
+说说用于回归的损失函数？	https://github.com/Sogrey/AI-QA/issues/196		代价函数与损失函数				
+说说用于分类的损失函数？	https://github.com/Sogrey/AI-QA/issues/197		代价函数与损失函数				
+说说检测与分割中的损失函数？	https://github.com/Sogrey/AI-QA/issues/198		代价函数与损失函数				
+说说交叉熵函数与最大似然函数的联系和区别？	https://github.com/Sogrey/AI-QA/issues/199		代价函数与损失函数				
+用公式说明下交叉熵函数与最大似然函数联系？	https://github.com/Sogrey/AI-QA/issues/200		代价函数与损失函数				
+说说Sigmoid作为激活函数时为什么要用交叉熵损失函数而不用均方误差损失函数？	https://github.com/Sogrey/AI-QA/issues/201		代价函数与损失函数				
+说说交叉熵损失函数（Cross-entropy）和 均方误差损失函数（MSE）的区别？	https://github.com/Sogrey/AI-QA/issues/202		代价函数与损失函数				
+推导交叉熵损失函数？	https://github.com/Sogrey/AI-QA/issues/203		代价函数与损失函数				
+说说交叉熵的思想？	https://github.com/Sogrey/AI-QA/issues/204		代价函数与损失函数				
+说说交叉熵损失函数为什么有log项？	https://github.com/Sogrey/AI-QA/issues/205		代价函数与损失函数				
+说说KL散度？	https://github.com/Sogrey/AI-QA/issues/206		代价函数与损失函数				
+说说深度神经网络（DNN）的损失函数是什么？	https://github.com/Sogrey/AI-QA/issues/207		代价函数与损失函数				
+手撕IoU?	https://github.com/Sogrey/AI-QA/issues/208		代价函数与损失函数				
+说说激活函数作用？	https://github.com/Sogrey/AI-QA/issues/209		激活函数				
+说说激活函数为什么需要非线性函数？	https://github.com/Sogrey/AI-QA/issues/210		激活函数				
+说说你知道的激活函数以及各自特点、适用场景？	https://github.com/Sogrey/AI-QA/issues/211		激活函数				
+说说ReLU6?	https://github.com/Sogrey/AI-QA/issues/212		激活函数				
+说说ELU指数线性单元特点？	https://github.com/Sogrey/AI-QA/issues/213		激活函数				
+说说Sigmoid的缺点，以及如何解决？	https://github.com/Sogrey/AI-QA/issues/214		激活函数				
+说说ReLU在零点可导吗，如何进行反向传播？	https://github.com/Sogrey/AI-QA/issues/215		激活函数				
+Sigmoid求导推导一下？	https://github.com/Sogrey/AI-QA/issues/216		激活函数				
+Softmax求导推导一下？	https://github.com/Sogrey/AI-QA/issues/217		激活函数				
+说说Softmax溢出怎么处理？	https://github.com/Sogrey/AI-QA/issues/218		激活函数				
+说说激活函数有哪些性质？	https://github.com/Sogrey/AI-QA/issues/219		激活函数				
+说说如何选择激活函数？	https://github.com/Sogrey/AI-QA/issues/220		激活函数				
+说说ReLU函数的特点？	https://github.com/Sogrey/AI-QA/issues/221		激活函数				
+说说什么时候用线性激活函数？	https://github.com/Sogrey/AI-QA/issues/222		激活函数				
+说说怎么理解ReLU负半区间也是非线性激活函数？	https://github.com/Sogrey/AI-QA/issues/223		激活函数				
+说说Softmax 函数如何应用于多分类？	https://github.com/Sogrey/AI-QA/issues/224		激活函数				
+说说优化函数的作用？	https://github.com/Sogrey/AI-QA/issues/225		优化函数				
+说说梯度下降法的作用？	https://github.com/Sogrey/AI-QA/issues/226		优化函数				
+说说梯度下降法算法步骤？	https://github.com/Sogrey/AI-QA/issues/227		优化函数				
+说说你知道的优化函数？	https://github.com/Sogrey/AI-QA/issues/228		优化函数				
+展开说说梯度下降、批次梯度下降、随机梯度下降？	https://github.com/Sogrey/AI-QA/issues/229		优化函数				
+说说Batch的影响？	https://github.com/Sogrey/AI-QA/issues/230		优化函数				
+说说批量梯度下降与随机梯度下降区别？	https://github.com/Sogrey/AI-QA/issues/231		优化函数				
+说说哪些方法对梯度引入动量进行改进？	https://github.com/Sogrey/AI-QA/issues/232		优化函数				
+说说哪些方法对学习率引入动量进行改进？	https://github.com/Sogrey/AI-QA/issues/233		优化函数				
+说说各优化器在优化什么以及大致优化步骤？	https://github.com/Sogrey/AI-QA/issues/234		优化函数				
+说说Adam的二阶矩原理？	https://github.com/Sogrey/AI-QA/issues/235		优化函数				
+说说过拟合与欠拟合？	https://github.com/Sogrey/AI-QA/issues/236		正则优化函数				
+说说什么是正则化？	https://github.com/Sogrey/AI-QA/issues/237		正则优化函数				
+说说正则化的作用？	https://github.com/Sogrey/AI-QA/issues/238		正则优化函数				
+说说有哪些解决过拟合问题的方法？	https://github.com/Sogrey/AI-QA/issues/239		正则优化函数				
+说说L1（lasso）与L2（ridge）正则的区别？	https://github.com/Sogrey/AI-QA/issues/240		正则优化函数				
+说说L1与L2为什么对于特征选择有着不同方式？	https://github.com/Sogrey/AI-QA/issues/241		正则优化函数				
+说说L1正则的缺点？	https://github.com/Sogrey/AI-QA/issues/242		正则优化函数				
+说说L1为什么可以让模型稀疏？	https://github.com/Sogrey/AI-QA/issues/243		正则优化函数				
+说说L1与L2符合什么分布？	https://github.com/Sogrey/AI-QA/issues/244		正则优化函数				
+说说BN（Batch Normolization）？	https://github.com/Sogrey/AI-QA/issues/245		正则优化函数				
+BN训练与测试有什么不同？	https://github.com/Sogrey/AI-QA/issues/246		正则优化函数				
+说说BN/LN/IN/GN？	https://github.com/Sogrey/AI-QA/issues/247		正则优化函数				
+说说Dropout改进？	https://github.com/Sogrey/AI-QA/issues/248		正则优化函数				
+说说BN与Dropout联合使用？	https://github.com/Sogrey/AI-QA/issues/249		正则优化函数				
+说说方差偏移？	https://github.com/Sogrey/AI-QA/issues/250		正则优化函数				
+说说Dropout的补偿？	https://github.com/Sogrey/AI-QA/issues/251		正则优化函数				
+说说BN的γ与β ？	https://github.com/Sogrey/AI-QA/issues/252		正则优化函数				
+推导BN+卷积的公式？	https://github.com/Sogrey/AI-QA/issues/253		正则优化函数				
+说说什么是网络参数初始化？	https://github.com/Sogrey/AI-QA/issues/254		初始化与归一化				
+说说为什么需要合理的参数初始化？	https://github.com/Sogrey/AI-QA/issues/255		初始化与归一化				
+说说理想的参数初始化应该是什么？	https://github.com/Sogrey/AI-QA/issues/256		初始化与归一化				
+说说你知道的初始化方法？	https://github.com/Sogrey/AI-QA/issues/257		初始化与归一化				
+说说全0初始化？	https://github.com/Sogrey/AI-QA/issues/258		初始化与归一化				
+说说等值初始化？	https://github.com/Sogrey/AI-QA/issues/259		初始化与归一化				
+说说随机初始化？	https://github.com/Sogrey/AI-QA/issues/260		初始化与归一化				
+说说随机初始化缺陷？	https://github.com/Sogrey/AI-QA/issues/261		初始化与归一化				
+说说Xavier初始化？	https://github.com/Sogrey/AI-QA/issues/262		初始化与归一化				
+说说He初始化？	https://github.com/Sogrey/AI-QA/issues/263		初始化与归一化				
+用公式说明梯度消失与梯度爆炸（手推）？	https://github.com/Sogrey/AI-QA/issues/264		初始化与归一化				
+说说为什么要归一化？	https://github.com/Sogrey/AI-QA/issues/265		初始化与归一化				
+说说为什么归一化能提高最优解的求解速度？	https://github.com/Sogrey/AI-QA/issues/266		初始化与归一化				
+说说归一化的类型？	https://github.com/Sogrey/AI-QA/issues/267		初始化与归一化				
+说说局部响应归一化作用？	https://github.com/Sogrey/AI-QA/issues/268		初始化与归一化				
+说说什么是批归一化？	https://github.com/Sogrey/AI-QA/issues/269		初始化与归一化				
+说说批归一化（BN）算法流程？	https://github.com/Sogrey/AI-QA/issues/270		初始化与归一化				
+说说什么是卷积？	https://github.com/Sogrey/AI-QA/issues/271		卷积				
+说说图像卷积过程？	https://github.com/Sogrey/AI-QA/issues/272		卷积				
+说说卷积层基本参数？	https://github.com/Sogrey/AI-QA/issues/273		卷积				
+说说卷积操作后图像大小计算方式？	https://github.com/Sogrey/AI-QA/issues/274		卷积				
+说说卷积神经网络中的权重共享？	https://github.com/Sogrey/AI-QA/issues/275		卷积				
+说说上采样中的反卷积？	https://github.com/Sogrey/AI-QA/issues/276		卷积				
+说说空洞卷积？	https://github.com/Sogrey/AI-QA/issues/277		卷积				
+说说空洞卷积输出计算公式？	https://github.com/Sogrey/AI-QA/issues/278		卷积				
+说说深度可分离卷积	https://github.com/Sogrey/AI-QA/issues/279		卷积				
+说说可分离卷积与常规卷积的计算量？	https://github.com/Sogrey/AI-QA/issues/280		卷积				
+说说为什么可分离卷积中Depthwise卷积后还要进行pointwise卷积？	https://github.com/Sogrey/AI-QA/issues/281		卷积				
+说说分组卷积？	https://github.com/Sogrey/AI-QA/issues/282		卷积				
+说说三维卷积？	https://github.com/Sogrey/AI-QA/issues/283		卷积				
+说说1x1卷积作用？	https://github.com/Sogrey/AI-QA/issues/284		卷积				
+说说卷积的底层实现/加速技巧？	https://github.com/Sogrey/AI-QA/issues/285		卷积				
+说说卷积神经网络的特点？	https://github.com/Sogrey/AI-QA/issues/286		卷积				
+手推卷积实现原理？	https://github.com/Sogrey/AI-QA/issues/287		卷积				
+说说什么是池化？	https://github.com/Sogrey/AI-QA/issues/288		池化				
+说说池化层的作用？	https://github.com/Sogrey/AI-QA/issues/289		池化				
+说说平均池化？	https://github.com/Sogrey/AI-QA/issues/290		池化				
+说说最大池化？	https://github.com/Sogrey/AI-QA/issues/291		池化				
+说说Stochastic pooling(随机池化)？	https://github.com/Sogrey/AI-QA/issues/292		池化				
+说说重叠池化？	https://github.com/Sogrey/AI-QA/issues/293		池化				
+说说空间金字塔池化？	https://github.com/Sogrey/AI-QA/issues/294		池化				
+说说ROI Pooling	https://github.com/Sogrey/AI-QA/issues/295		池化				
+说说最大池化与平均池化是如何进行反向传播的？	https://github.com/Sogrey/AI-QA/issues/296		池化				
+说说卷积层与池化层的区别？	https://github.com/Sogrey/AI-QA/issues/297		池化				
+说说池化操作对输出特征图的计算方式？	https://github.com/Sogrey/AI-QA/issues/298		池化				
+说说相机标定？	https://github.com/Sogrey/AI-QA/issues/299		传统图像算法				
+说说图像的边缘是什么？	https://github.com/Sogrey/AI-QA/issues/300		传统图像算法				
+说说边缘检测的任务以及基本原理	https://github.com/Sogrey/AI-QA/issues/301		传统图像算法				
+说说Canny边缘检测算子？	https://github.com/Sogrey/AI-QA/issues/302		传统图像算法				
+说说除Canny外还知道什么边缘检测算子？	https://github.com/Sogrey/AI-QA/issues/303		传统图像算法				
+说说霍夫变换步骤？	https://github.com/Sogrey/AI-QA/issues/304		传统图像算法				
+说说仿射变换？	https://github.com/Sogrey/AI-QA/issues/305		传统图像算法				
+说说透视变换？	https://github.com/Sogrey/AI-QA/issues/306		传统图像算法				
+说说最小二乘法？	https://github.com/Sogrey/AI-QA/issues/307		传统图像算法				
+说说SIFT算子以及有什么特点？	https://github.com/Sogrey/AI-QA/issues/308		传统图像算法				
+说说SIFT特征提取与匹配算法步骤？	https://github.com/Sogrey/AI-QA/issues/309		传统图像算法				
+说说SIFT和SURF区别？	https://github.com/Sogrey/AI-QA/issues/310		传统图像算法				
+说说图像腐蚀与膨胀？	https://github.com/Sogrey/AI-QA/issues/311		传统图像算法				
+说说图像开闭运算？	https://github.com/Sogrey/AI-QA/issues/312		传统图像算法				
+说说了解哪些插值算法？	https://github.com/Sogrey/AI-QA/issues/313		传统图像算法				
+说说双线性插值操作过程？	https://github.com/Sogrey/AI-QA/issues/314		传统图像算法				
+说说分类模型评估有哪些常用方法？	https://github.com/Sogrey/AI-QA/issues/315		模型评价指标				
+说说回归模型评估有哪些常用方法？	https://github.com/Sogrey/AI-QA/issues/316		模型评价指标				
+说说混淆矩阵？	https://github.com/Sogrey/AI-QA/issues/317		模型评价指标				
+说说错误率与精度？	https://github.com/Sogrey/AI-QA/issues/318		模型评价指标				
+说说查准率、查全率、F1-Score？	https://github.com/Sogrey/AI-QA/issues/319		模型评价指标				
+说说如何计算TPR与FPR？	https://github.com/Sogrey/AI-QA/issues/320		模型评价指标				
+说说ROC与AUC？	https://github.com/Sogrey/AI-QA/issues/321		模型评价指标				
+说说ROC曲线如何画？	https://github.com/Sogrey/AI-QA/issues/322		模型评价指标				
+说说AUC的定义？	https://github.com/Sogrey/AI-QA/issues/323		模型评价指标				
+说说如何计算AUC？	https://github.com/Sogrey/AI-QA/issues/324		模型评价指标				
+说说AUC的两种计算方法？	https://github.com/Sogrey/AI-QA/issues/325		模型评价指标				
+说说AUC优缺点？	https://github.com/Sogrey/AI-QA/issues/326		模型评价指标				
+说说为什么ROC曲线对正负样本比例不敏感？	https://github.com/Sogrey/AI-QA/issues/327		模型评价指标				
+说说PR曲线图？	https://github.com/Sogrey/AI-QA/issues/328		模型评价指标				
+说说AP与mAP？	https://github.com/Sogrey/AI-QA/issues/329		模型评价指标				
+说说经典分类网络有哪些？	https://github.com/Sogrey/AI-QA/issues/330		经典分类网络与发展				
+说说LeNet-5？	https://github.com/Sogrey/AI-QA/issues/331		经典分类网络与发展				
+说说AlexNet？	https://github.com/Sogrey/AI-QA/issues/332		经典分类网络与发展				
+说说Network in Network？	https://github.com/Sogrey/AI-QA/issues/333		经典分类网络与发展				
+说说VGGNet？	https://github.com/Sogrey/AI-QA/issues/334		经典分类网络与发展				
+说说GoogLeNet？	https://github.com/Sogrey/AI-QA/issues/335		经典分类网络与发展				
+说说ResNet?	https://github.com/Sogrey/AI-QA/issues/336		经典分类网络与发展				
+说说Inception系列？	https://github.com/Sogrey/AI-QA/issues/337		经典分类网络与发展				
+说说DenseNet？	https://github.com/Sogrey/AI-QA/issues/338		经典分类网络与发展				
+说说Xception？	https://github.com/Sogrey/AI-QA/issues/339		经典分类网络与发展				
+简要说说MobileNet系列？	https://github.com/Sogrey/AI-QA/issues/340		经典分类网络与发展				
+说说ShuffleNet？	https://github.com/Sogrey/AI-QA/issues/341		经典分类网络与发展				
+说说SENet？	https://github.com/Sogrey/AI-QA/issues/342		经典分类网络与发展				
+说说目标检测领域几大任务？	https://github.com/Sogrey/AI-QA/issues/343		经典目标检测网络与发展				
+说说目标检测算法有哪些分类？	https://github.com/Sogrey/AI-QA/issues/344		经典目标检测网络与发展				
+说说Single Shot MultiBox Detector（SSD）？	https://github.com/Sogrey/AI-QA/issues/345		经典目标检测网络与发展				
+说说DSSD？	https://github.com/Sogrey/AI-QA/issues/346		经典目标检测网络与发展				
+说说You Only Look Once v1（YOLOv1）	https://github.com/Sogrey/AI-QA/issues/347		经典目标检测网络与发展				
+说说YOLOv2？	https://github.com/Sogrey/AI-QA/issues/348		经典目标检测网络与发展				
+说说YOLOv3？	https://github.com/Sogrey/AI-QA/issues/349		经典目标检测网络与发展				
+说说YOLOv4?	https://github.com/Sogrey/AI-QA/issues/350		经典目标检测网络与发展				
+说说R-CNN？	https://github.com/Sogrey/AI-QA/issues/351		经典目标检测网络与发展				
+说说Fast R-CNN？	https://github.com/Sogrey/AI-QA/issues/352		经典目标检测网络与发展				
+说说Faster R-CNN？	https://github.com/Sogrey/AI-QA/issues/353		经典目标检测网络与发展				
+说说Faster R-CNN 训练和测试的流程有什么不一样？	https://github.com/Sogrey/AI-QA/issues/354		经典目标检测网络与发展				
+说说Fast R-CNN中的RoI Pooling？	https://github.com/Sogrey/AI-QA/issues/355		经典目标检测网络与发展				
+说说非极大值抑制流程？	https://github.com/Sogrey/AI-QA/issues/356		经典目标检测网络与发展				
+手推NMS？	https://github.com/Sogrey/AI-QA/issues/357		经典目标检测网络与发展				
+说说Anchor锚框？	https://github.com/Sogrey/AI-QA/issues/358		经典目标检测网络与发展				
+说说Anchor based优缺点？	https://github.com/Sogrey/AI-QA/issues/359		经典目标检测网络与发展				
+说说Anchor free优缺点？	https://github.com/Sogrey/AI-QA/issues/360		经典目标检测网络与发展				
+说说什么是类别不均衡，会带来什么问题？	https://github.com/Sogrey/AI-QA/issues/361		经典目标检测网络与发展				
+说说为什么二阶段网络不会出现类别不均衡问题？	https://github.com/Sogrey/AI-QA/issues/362		经典目标检测网络与发展				
+说说Focal Loss？（肥肠重要）	https://github.com/Sogrey/AI-QA/issues/363		经典目标检测网络与发展				
+说说图像分割有哪几类？	https://github.com/Sogrey/AI-QA/issues/364		经典分割网络与发展				
+说说为什么传统CNN的输入图片是固定大小？	https://github.com/Sogrey/AI-QA/issues/365		经典分割网络与发展				
+说说FCN？	https://github.com/Sogrey/AI-QA/issues/366		经典分割网络与发展				
+说说SegNet？	https://github.com/Sogrey/AI-QA/issues/367		经典分割网络与发展				
+说说使用池化层进行上采样的优势？	https://github.com/Sogrey/AI-QA/issues/368		经典分割网络与发展				
+说说U-Net？	https://github.com/Sogrey/AI-QA/issues/369		经典分割网络与发展				
+说说PSPNet？	https://github.com/Sogrey/AI-QA/issues/370		经典分割网络与发展				
+说说DeepLab v1？	https://github.com/Sogrey/AI-QA/issues/371		经典分割网络与发展				
+说说DeepLab v2？	https://github.com/Sogrey/AI-QA/issues/372		经典分割网络与发展				
+说说DeepLab v3？	https://github.com/Sogrey/AI-QA/issues/373		经典分割网络与发展				
+说说Mask R-CNN？	https://github.com/Sogrey/AI-QA/issues/374		经典分割网络与发展				
+说说RoIAlign？	https://github.com/Sogrey/AI-QA/issues/375		经典分割网络与发展				
+说说什么是Transformer？	https://github.com/Sogrey/AI-QA/issues/376		Transformer专题				
+说说Transformer中的Encoder？	https://github.com/Sogrey/AI-QA/issues/377		Transformer专题				
+说说Transformer中的Decoder？	https://github.com/Sogrey/AI-QA/issues/378		Transformer专题				
+说说Transformer在训练与测试阶段Decoder的输入、输出是什么？	https://github.com/Sogrey/AI-QA/issues/379		Transformer专题				
+说说Transformer Encoder和Decoder有哪些不同？	https://github.com/Sogrey/AI-QA/issues/380		Transformer专题				
+说说什么是Transformer中的Embedding?	https://github.com/Sogrey/AI-QA/issues/381		Transformer专题				
+说说Positional Embedding？	https://github.com/Sogrey/AI-QA/issues/382		Transformer专题				
+说说说说什么是Transformer中的Attention?	https://github.com/Sogrey/AI-QA/issues/383		Transformer专题				
+说说Transformer Attention中的Q、K、V？	https://github.com/Sogrey/AI-QA/issues/384		Transformer专题				
+说说什么是Transformer中 Attention的实现步骤?	https://github.com/Sogrey/AI-QA/issues/385		Transformer专题				
+说说什么是Transformer中的Multi head attention？	https://github.com/Sogrey/AI-QA/issues/386		Transformer专题				
+说说什么是Transformer中的Mask Multi head attention？	https://github.com/Sogrey/AI-QA/issues/387		Transformer专题				
+说说什么是Transformer中的Feed Forward Networks？	https://github.com/Sogrey/AI-QA/issues/388		Transformer专题				
+阐述Multi-head Attention机制中通过Linear layer计算QKV的logical和physical partition。	https://github.com/Sogrey/AI-QA/issues/616		Transformer专题				
+阐述Transformer中所有可训练操作的功能。	https://github.com/Sogrey/AI-QA/issues/617		Transformer专题				
+阐述QKV在Transformer中的功能。	https://github.com/Sogrey/AI-QA/issues/618		Transformer专题				
+解释Transformer中Attention Score衡量不同Words Relevance的原理。	https://github.com/Sogrey/AI-QA/issues/619		Transformer专题				
+描述Transformer如何知道什么样的Weights能更好地表达不同信息部分的注意力。	https://github.com/Sogrey/AI-QA/issues/620		Transformer专题				
+如何减少Transformer中训练后的Word Embeddings的Bias?	https://github.com/Sogrey/AI-QA/issues/621		Transformer专题				
+解决Self-attention和Word与自身Attention的问题?	https://github.com/Sogrey/AI-QA/issues/622		Transformer专题				
+Transformer如何有效表示NLP、CV等AI领域的信息?	https://github.com/Sogrey/AI-QA/issues/623		Transformer专题				
+通过GroundTruth训练Transformer使其具有泛化能力的原因?	https://github.com/Sogrey/AI-QA/issues/624		Transformer专题				
+Transformer的Attention计算时为何需要进行Scaling?	https://github.com/Sogrey/AI-QA/issues/625		Transformer专题				
+输入文本词汇的顺序如何由position encoding或multi-head attention实现?	https://github.com/Sogrey/AI-QA/issues/626		Transformer专题				
+描述multi-head attention的实现方式。	https://github.com/Sogrey/AI-QA/issues/627		Transformer专题				
+描述Transformer中non-linear操作的类型和数学原理。	https://github.com/Sogrey/AI-QA/issues/628		Transformer专题				
+为何Transformer论文作者声称"Attention is all you need"?	https://github.com/Sogrey/AI-QA/issues/629		Transformer专题				
+谈-下Teacher forcing的数学原理及其在Transformer中的应用。	https://github.com/Sogrey/AI-QA/issues/630		Transformer专题				
+在Transformer中Decoder进行Inference时接收的输入信息差异?	https://github.com/Sogrey/AI-QA/issues/631		Transformer专题				
+Transformer采用Inference流程进行Training的问题?	https://github.com/Sogrey/AI-QA/issues/632		Transformer专题				
+Transformer的Matrix Dimensions为何是3D的?	https://github.com/Sogrey/AI-QA/issues/633		Transformer专题				
+描述单Encoder和Decoder的Transformer使用Attention的地方及其功能。	https://github.com/Sogrey/AI-QA/issues/634		Transformer专题				
+Training和Inference时Masking在Transformer Attention机制中的功能和数学实现。	https://github.com/Sogrey/AI-QA/issues/635		Transformer专题				
+描述Transformer的TrainingLoss工作流程和数学公式。	https://github.com/Sogrey/AI-QA/issues/636		Transformer专题				
+阐述Multi-head Attention中通过Linear layer计算QKV的partition。	https://github.com/Sogrey/AI-QA/issues/637		Transformer专题				
+如何减少Transformer中训练后的Word Embeddings的Bias?	https://github.com/Sogrey/AI-QA/issues/638		Transformer专题				
+如何使用Transformer实现对话系统并判定用户交流内容是否离题?	https://github.com/Sogrey/AI-QA/issues/639		Transformer专题				
+Transformer训练时学习率和Dropout的设定?	https://github.com/Sogrey/AI-QA/issues/640		Transformer专题				
+如何训练Transformer处理数据量差异大的多类别数据?	https://github.com/Sogrey/AI-QA/issues/591		Transformer专题				
+如何使用多种类小样本对Transformer训练取得好的分类效果?	https://github.com/Sogrey/AI-QA/issues/592		Transformer专题				
+在输入Embeddings时是否可以使用多方来源的词嵌入?	https://github.com/Sogrey/AI-QA/issues/593		Transformer专题				
+更深更宽的Transformer网络是否意味着更强的预训练模型?	https://github.com/Sogrey/AI-QA/issues/594		Transformer专题				
+如何降低Transformer中Embedding中的参数数量?	https://github.com/Sogrey/AI-QA/issues/595		Transformer专题				
+描述Trasnformer不同Layer之间的FeedForward神经网络之间的联系。	https://github.com/Sogrey/AI-QA/issues/596		Transformer专题				
+如何降低Transformer的Feedforward层的参数数量?	https://github.com/Sogrey/AI-QA/issues/597		Transformer专题				
+Transformer的Layer深度过深会可能导致什么现象?	https://github.com/Sogrey/AI-QA/issues/598		Transformer专题				
+如何大规模降低Transformer中Embedding中的参数数量?	https://github.com/Sogrey/AI-QA/issues/599		Transformer专题				
+如何使用Transformer实现Zero-shot Learning?	https://github.com/Sogrey/AI-QA/issues/600		Transformer专题				
+描述至少2种对不同训练模型训练出来的Embeddings进行相似度比较的方法。	https://github.com/Sogrey/AI-QA/issues/601		Transformer专题				
+如何使得小模型例如LSTM具有大模型例如Bert的能力?	https://github.com/Sogrey/AI-QA/issues/602		Transformer专题				
+训练后的BERT模型泛化能力的限制是什么?	https://github.com/Sogrey/AI-QA/issues/603		Transformer专题				
+GPT的auto-regressive语言模型架构在信息表示方面有什么缺陷?	https://github.com/Sogrey/AI-QA/issues/604		Transformer专题				
+描述BERT中MLM实现中的缺陷及可能的解决方案	https://github.com/Sogrey/AI-QA/issues/605		Transformer专题				
+从数学角度阐明对Transformer任意位置和长度进行Mask的方式。	https://github.com/Sogrey/AI-QA/issues/606		Transformer专题				
+描述Encoder和Decoder中Attention机制的不同之处。	https://github.com/Sogrey/AI-QA/issues/607		Transformer专题				
+描述Transformer中Decoder的Embeddinglayers架构设计、运行流程和数学原理。	https://github.com/Sogrey/AI-QA/issues/608		Transformer专题				
+描述Transformer进行Training的全生命周期的在Decoder中是如何进行Embedding的。	https://github.com/Sogrey/AI-QA/issues/609		Transformer专题				
+描述Transformer进行Inference的全生命周期的在Decoder中是如何进行Embedding的。	https://github.com/Sogrey/AI-QA/issues/610		Transformer专题				
+如果Transformer采用和Inference同样的流程进行Training，会有什么弊端?	https://github.com/Sogrey/AI-QA/issues/611		Transformer专题				
+为何Transformer的Matrix Dimensions是3D的?	https://github.com/Sogrey/AI-QA/issues/612		Transformer专题				
+描述只由一个Encoder和Decoder的Transformer使用了Attention的地方及其功能。	https://github.com/Sogrey/AI-QA/issues/613		Transformer专题				
+描述Training和Inference时Masking在Transformer使用Attention机制的地方的功能和数学实现。	https://github.com/Sogrey/AI-QA/issues/614		Transformer专题				
+描述Transformer的TrainingLoss工作流程和数学公式。	https://github.com/Sogrey/AI-QA/issues/615		Transformer专题				
+为什么在进行多头注意力的时候需要对每个head进行降维?	https://github.com/Sogrey/AI-QA/issues/566		Transformer专题				
+讲一下Transformer的Encoder模块?	https://github.com/Sogrey/AI-QA/issues/567		Transformer专题				
+为何在获取输入词向量之后需要对矩阵乘以embedding size的开方?	https://github.com/Sogrey/AI-QA/issues/568		Transformer专题				
+简单介绍Transformer的位置编码?	https://github.com/Sogrey/AI-QA/issues/569		Transformer专题				
+了解哪些关于位置编码的技术?	https://github.com/Sogrey/AI-QA/issues/570		Transformer专题				
+简单讲一下Transformer中的残差结构以及意义。	https://github.com/Sogrey/AI-QA/issues/571		Transformer专题				
+为什么transformer块使用LayerNorm而不是BatchNorm?	https://github.com/Sogrey/AI-QA/issues/572		Transformer专题				
+讲一下BatchNorm技术及其优缺点?	https://github.com/Sogrey/AI-QA/issues/573		Transformer专题				
+简单描述一下Transformer中的前馈神经网络?使用了什么激活函数?相关优缺点?Encoder端和Decoder端是如何进行交互的?	https://github.com/Sogrey/AI-QA/issues/574		Transformer专题				
+Encoder端和Decoder端是如何进行交互的?(在这里可以问一下关于seq2seq的attention知识)	https://github.com/Sogrey/AI-QA/issues/575		Transformer专题				
+Transformer的并行化提现在哪个地方?Decoder端可以做并行化吗?	https://github.com/Sogrey/AI-QA/issues/576		Transformer专题				
+描述一下wordpiece model和 byte pair encoding? Dropout是如何设定的，位置在哪里?Dropout在测试的需要有什么需要注意的吗?	https://github.com/Sogrey/AI-QA/issues/577		Transformer专题				
+Transformer训练的时候学习率是如何设定的?	https://github.com/Sogrey/AI-QA/issues/578		Transformer专题				
+Dropout是如何设定的?	https://github.com/Sogrey/AI-QA/issues/579		Transformer专题				
+Bert的mask为何不学习transformer在attention处进行屏蔽score的技巧?	https://github.com/Sogrey/AI-QA/issues/580		Transformer专题				
+Transformer中的可训练Queries、Keys和Values矩阵从哪儿来?	https://github.com/Sogrey/AI-QA/issues/581		Transformer专题				
+Transformer的Feed Forward层在训练的时候到底在训练什么?	https://github.com/Sogrey/AI-QA/issues/582		Transformer专题				
+具体分析Transformer的Embeddings层、Attention层和Feedforward层的复杂度。	https://github.com/Sogrey/AI-QA/issues/583		Transformer专题				
+Transformer的PositionalEncoding如何表达相对位置关系?	https://github.com/Sogrey/AI-QA/issues/584		Transformer专题				
+Layer Normalization蕴含的神经网络的假设是什么?	https://github.com/Sogrey/AI-QA/issues/585		Transformer专题				
+从数据的角度分析Transformer中的Decoder和Encoder的依存关系。	https://github.com/Sogrey/AI-QA/issues/586		Transformer专题				
+描述Transformer中的Tokenization的数学原理、运行流程、问题及改进方法。	https://github.com/Sogrey/AI-QA/issues/587		Transformer专题				
+描述把self-attention复杂度从O(n^2)降低到O(n)的方案。	https://github.com/Sogrey/AI-QA/issues/588		Transformer专题				
+Bert的CLS能够有效的表达SentenceEmbeddings吗?	https://github.com/Sogrey/AI-QA/issues/589		Transformer专题				
+使用BPE进行Tokenization对于Cross-lingual语言模型的意义?	https://github.com/Sogrey/AI-QA/issues/590		Transformer专题				
+Transformer为何使用多头注意力机制?(为什么不用一个头)	https://github.com/Sogrey/AI-QA/issues/561		Transformer专题				
+Transformer为什么Q和K使用不同的权重矩阵生成?为何不能使用同一个值进行自身的点乘?(注意和第一个问题的区别)	https://github.com/Sogrey/AI-QA/issues/562		Transformer专题				
+Transformer计算attention的时候为何选择点乘而不是加法?两者计算复杂度和效果上有什么区别?	https://github.com/Sogrey/AI-QA/issues/563		Transformer专题				
+为什么在进行softmax之前需要对attention进行scaled?(为什么除以dk的平方根)，并使用公式推导进行讲解	https://github.com/Sogrey/AI-QA/issues/564		Transformer专题				
+在计算attention score的时候如何对padding做mask操作?	https://github.com/Sogrey/AI-QA/issues/565		Transformer专题				
+说说你知道的特征工程？	https://github.com/Sogrey/AI-QA/issues/389		特征工程				
+说说遇到缺值的情况如何处理？	https://github.com/Sogrey/AI-QA/issues/390		特征工程				
+说说机器学习中解决样本不均衡问题的方法？	https://github.com/Sogrey/AI-QA/issues/391		特征工程				
+说说深度学习中解决样本不均衡问题的方法？	https://github.com/Sogrey/AI-QA/issues/392		特征工程				
+说说如何解决训练样本少的问题？	https://github.com/Sogrey/AI-QA/issues/393		特征工程				
+说说常见的特征筛选方法？	https://github.com/Sogrey/AI-QA/issues/394		特征工程				
+说说特征选择的目的？	https://github.com/Sogrey/AI-QA/issues/395		特征工程				
+说说训练时出现Nan的原因？	https://github.com/Sogrey/AI-QA/issues/396		特征工程				
+说说怎么找出相似性高的特征并去掉？	https://github.com/Sogrey/AI-QA/issues/397		特征工程				
+说说你知道的模型压缩方法？	https://github.com/Sogrey/AI-QA/issues/398		模型优化				
+说说模型压缩的作用与意义？	https://github.com/Sogrey/AI-QA/issues/399		模型优化				
+说说剪枝与稀疏约束？	https://github.com/Sogrey/AI-QA/issues/400		模型优化				
+说说参数量化方法？	https://github.com/Sogrey/AI-QA/issues/401		模型优化				
+说说二值网络？	https://github.com/Sogrey/AI-QA/issues/402		模型优化				
+说说知识蒸馏？	https://github.com/Sogrey/AI-QA/issues/403		模型优化				
+说说降低网络复杂度但不影响精度的方法？	https://github.com/Sogrey/AI-QA/issues/404		模型优化				
+说说模型优化加速方法？	https://github.com/Sogrey/AI-QA/issues/405		模型优化				
+说说TensorRT加速原理？	https://github.com/Sogrey/AI-QA/issues/406		模型优化				
+说说低秩近似？	https://github.com/Sogrey/AI-QA/issues/407		模型优化				
+介绍一下大模型RAG 内容缺失问题?	https://github.com/Sogrey/AI-QA/issues/408		RAG增强检索				
+[大模型RAG] 介绍一下 错过排名靠前的文档 问题?	https://github.com/Sogrey/AI-QA/issues/409		RAG增强检索				
+[大模型RAG] 介绍一下 脱离上下文 -整合策略的限制 问题?	https://github.com/Sogrey/AI-QA/issues/410		RAG增强检索				
+[大模型RAG]介绍一下 未能提取答案 问题?	https://github.com/Sogrey/AI-QA/issues/411		RAG增强检索				
+[大模型RAG]  介绍一下 格式错误 问题?	https://github.com/Sogrey/AI-QA/issues/412		RAG增强检索				
+[大模型RAG] 介绍一下 特异性错误 问题?	https://github.com/Sogrey/AI-QA/issues/413		RAG增强检索				
+[大模型RAG] 介绍一下 回答不全面 问题?	https://github.com/Sogrey/AI-QA/issues/414		RAG增强检索				
+[大模型RAG] 介绍一下 数据处理能力的挑战 问题?	https://github.com/Sogrey/AI-QA/issues/415		RAG增强检索				
+[大模型RAG] 如何 解决 结构化数据查询的难题 问题?	https://github.com/Sogrey/AI-QA/issues/416		RAG增强检索				
+[大模型RAG] 如何 解决 从复杂PDF文件中提取数据 问题?	https://github.com/Sogrey/AI-QA/issues/417		RAG增强检索				
+[大模型RAG] 如何 解决 备用模型 问题?	https://github.com/Sogrey/AI-QA/issues/418		RAG增强检索				
+ 如何 解决 大语言模型!(LLM)的安全挑战 问题?	https://github.com/Sogrey/AI-QA/issues/419		RAG增强检索				
+RAG 有哪些优点?	https://github.com/Sogrey/AI-QA/issues/420		RAG增强检索				
+RAG 存在哪些局限性?	https://github.com/Sogrey/AI-QA/issues/421		RAG增强检索				
+为什么 需要 RAG-Fusion?	https://github.com/Sogrey/AI-QA/issues/422		RAG增强检索				
+说一下 RAG-Fusion 核心技术?	https://github.com/Sogrey/AI-QA/issues/423		RAG增强检索				
+[大模型RAG]  [RAG-Fusion]  说一下 RAG-Fusion 工作流程?	https://github.com/Sogrey/AI-QA/issues/424		RAG增强检索				
+[大模型RAG] [RAG-Fusion] 什么是多查询生成？	https://github.com/Sogrey/AI-QA/issues/425		RAG增强检索				
+[大模型RAG] [RAG-Fusion] 说一下 多查询生成 工作原理?	https://github.com/Sogrey/AI-QA/issues/426		RAG增强检索				
+[大模型RAG] [RAG-Fusion] 说一下 多查询生成 技术实现(提示工程)?	https://github.com/Sogrey/AI-QA/issues/427		RAG增强检索				
+[大模型RAG] 什么是逆向排名融合(RRF)？	https://github.com/Sogrey/AI-QA/issues/428		RAG增强检索				
+[大模型RAG] 为什么选择RRF?	https://github.com/Sogrey/AI-QA/issues/429		RAG增强检索				
+[大模型RAG] 说一下RRF 技术实现?	https://github.com/Sogrey/AI-QA/issues/430		RAG增强检索				
+[大模型RAG] 说一下生成性输出 用户意图保留 技术实现。	https://github.com/Sogrey/AI-QA/issues/431		RAG增强检索				
+[大模型RAG] RAG-Fusion 的优势和不足	https://github.com/Sogrey/AI-QA/issues/432		RAG增强检索				
+[大模型RAG] 说一下RAG 工作流程	https://github.com/Sogrey/AI-QA/issues/433		RAG增强检索				
+[大模型RAG]  RAG 各模块有哪些优化策略?	https://github.com/Sogrey/AI-QA/issues/434		RAG增强检索				
+[大模型RAG] RAG 架构优化有哪些优化策略?	https://github.com/Sogrey/AI-QA/issues/435		RAG增强检索				
+[大模型RAG] 如何利用 知识图谱(KG)进行上下文增强?	https://github.com/Sogrey/AI-QA/issues/436		RAG增强检索				
+[大模型RAG] 典型RAG架构中，向量数据库进行上下文增强 存在哪些问题?	https://github.com/Sogrey/AI-QA/issues/437		RAG增强检索				
+[大模型RAG]  如何利用 知识图谱(KG)进行上下文增强?	https://github.com/Sogrey/AI-QA/issues/438		RAG增强检索				
+[大模型RAG] Self-RAG:如何让 大模型 对 召回结果 进行筛选?	https://github.com/Sogrey/AI-QA/issues/439		RAG增强检索				
+[大模型RAG] 典型RAG架构中，向量数据库 存在哪些问题?	https://github.com/Sogrey/AI-QA/issues/440		RAG增强检索				
+[大模型RAG] Self-RAG:如何让大模型 对 召回结果 进行筛选?	https://github.com/Sogrey/AI-QA/issues/441		RAG增强检索				
+[大模型RAG] Self-RAG 的 创新点是什么?	https://github.com/Sogrey/AI-QA/issues/442		RAG增强检索				
+[大模型RAG] Self-RAG的训练过程?	https://github.com/Sogrey/AI-QA/issues/443		RAG增强检索				
+[大模型RAG] Self-RAG 的 推理过程?	https://github.com/Sogrey/AI-QA/issues/444		RAG增强检索				
+[大模型RAG] Self-RAG 的 代码实战?	https://github.com/Sogrey/AI-QA/issues/445		RAG增强检索				
+[大模型RAG] [多模态] 如何让 RAG 支持 多模态数据格式?	https://github.com/Sogrey/AI-QA/issues/446		RAG增强检索				
+[大模型RAG] [多模态] 如何让 RAG 支持 半结构化RAG(文本+表格)?	https://github.com/Sogrey/AI-QA/issues/447		RAG增强检索				
+[大模型RAG] [多模态] 如何让 RAG 支持 多模态RAG(文本+表格+图片)?	https://github.com/Sogrey/AI-QA/issues/448		RAG增强检索				
+[大模型RAG] [多模态] 如何让 RAG 支持 私有化多模态RAG(文本+表格+图片)?	https://github.com/Sogrey/AI-QA/issues/449		RAG增强检索				
+[大模型RAG] RAG Fusion 优化策略	https://github.com/Sogrey/AI-QA/issues/450		RAG增强检索				
+[大模型RAG] RAG 结合 SFT	https://github.com/Sogrey/AI-QA/issues/451		RAG增强检索				
+[大模型RAG] bert在RAG中具体是起到了一个什么作用	https://github.com/Sogrey/AI-QA/issues/452		RAG增强检索				
+[大模型RAG] RAG 索引优化有哪些优化策略?	https://github.com/Sogrey/AI-QA/issues/453		RAG增强检索				
+[大模型RAG] RAG检索召回率低，一般都有哪些解决方案呀。尝试过不同大小的chunk，和混合检索。效果都不太好，然后优化?	https://github.com/Sogrey/AI-QA/issues/454		RAG增强检索				
+[大模型RAG] RAG 如何 优化索引结构?	https://github.com/Sogrey/AI-QA/issues/455		RAG增强检索				
+[大模型RAG] 如何通过 混合检索 提升 RAG 效果?	https://github.com/Sogrey/AI-QA/issues/456		RAG增强检索				
+[大模型RAG] 如何通过 重新排名 提升 RAG 效果?	https://github.com/Sogrey/AI-QA/issues/457		RAG增强检索				
+[大模型RAG] RAG 索引数据优化有哪些优化策略?	https://github.com/Sogrey/AI-QA/issues/458		RAG增强检索				
+[大模型RAG] RAG 如何 提升索引数据的质量?	https://github.com/Sogrey/AI-QA/issues/459		RAG增强检索				
+[大模型RAG] 如何通过添加元数据 提升 RAG 效果?	https://github.com/Sogrey/AI-QA/issues/460		RAG增强检索				
+[大模型RAG] 如何通过 输入查询与文档对齐 提升 RAG 效果?	https://github.com/Sogrey/AI-QA/issues/461		RAG增强检索				
+[大模型RAG] 如何通过 提示压缩 提升 RAG 效果?	https://github.com/Sogrey/AI-QA/issues/462		RAG增强检索				
+[大模型RAG] 如何通过 查询重写和扩展 提升 RAG 效果?	https://github.com/Sogrey/AI-QA/issues/463		RAG增强检索				
+[大模型RAG] Rag 的垂直优化	https://github.com/Sogrey/AI-QA/issues/464		RAG增强检索				
+[大模型RAG] RAG 的水平扩展	https://github.com/Sogrey/AI-QA/issues/465		RAG增强检索				
+[大模型RAG] RAG 生态系统	https://github.com/Sogrey/AI-QA/issues/466		RAG增强检索				
+LLMS 已经具备了较强能力了，存在哪些不足点?	https://github.com/Sogrey/AI-QA/issues/467		RAG增强检索				
+[大模型RAG] 如何获得准确的语义表示?	https://github.com/Sogrey/AI-QA/issues/468		RAG增强检索				
+[大模型RAG] 如何协调查询和文档的语义空间?	https://github.com/Sogrey/AI-QA/issues/469		RAG增强检索				
+[大模型RAG] 如何对齐检索模型的输出和大语言模型的偏好?	https://github.com/Sogrey/AI-QA/issues/470		RAG增强检索				
+[大模型RAG] 如何通过后检索处理提升检索结果?	https://github.com/Sogrey/AI-QA/issues/471		RAG增强检索				
+[大模型RAG] 如何优化生成器应对输入数据?	https://github.com/Sogrey/AI-QA/issues/472		RAG增强检索				
+[大模型RAG] 使用 RAG 的好处?	https://github.com/Sogrey/AI-QA/issues/473		RAG增强检索				
+[大模型RAG] RAG VS SFT	https://github.com/Sogrey/AI-QA/issues/474		RAG增强检索				
+[大模型RAG] 介绍一下 RAG 典型实现方法?	https://github.com/Sogrey/AI-QA/issues/475		RAG增强检索				
+[大模型RAG] 如何 构建 数据索引?	https://github.com/Sogrey/AI-QA/issues/476		RAG增强检索				
+[大模型RAG] 如何对数据进行 检索(Retrieval)?	https://github.com/Sogrey/AI-QA/issues/477		RAG增强检索				
+[大模型RAG] 对于 检索到的文本，如果生成正确回复?	https://github.com/Sogrey/AI-QA/issues/478		RAG增强检索				
+[大模型RAG] 介绍一下 RAG 典型案例? ChatPDF及其 复刻版、Baichuan、Multi-modal retrieval-based LMs	https://github.com/Sogrey/AI-QA/issues/479		RAG增强检索				
+[大模型RAG] RAG 存在什么问题?	https://github.com/Sogrey/AI-QA/issues/480		RAG增强检索				
+[大模型RAG] 为什么需要对文本分块?	https://github.com/Sogrey/AI-QA/issues/481		RAG增强检索				
+[大模型RAG] 能不能介绍一下常见的文本分块方法?	https://github.com/Sogrey/AI-QA/issues/482		RAG增强检索				
+[大模型RAG] 一般的文本分块方法	https://github.com/Sogrey/AI-QA/issues/483		RAG增强检索				
+[大模型RAG] 正则拆分的文本分块方法	https://github.com/Sogrey/AI-QA/issues/484		RAG增强检索				
+[大模型RAG] 文本分块 SpacyText Splitter 方法	https://github.com/Sogrey/AI-QA/issues/485		RAG增强检索				
+[大模型RAG] 基于langchain 的 CharacterTextSplitter方法	https://github.com/Sogrey/AI-QA/issues/486		RAG增强检索				
+[大模型RAG] 基于langchain 的 递归字符切分 方法	https://github.com/Sogrey/AI-QA/issues/487		RAG增强检索				
+[大模型RAG] HTML文本拆分 方法	https://github.com/Sogrey/AI-QA/issues/488		RAG增强检索				
+[大模型RAG] Markdown 文本拆分 方法	https://github.com/Sogrey/AI-QA/issues/489		RAG增强检索				
+[大模型RAG] Python代码拆分 方法	https://github.com/Sogrey/AI-QA/issues/490		RAG增强检索				
+[大模型RAG] LaTex 文本拆分 方法	https://github.com/Sogrey/AI-QA/issues/491		RAG增强检索				
+chunk 是怎么切的?固定?语义?还是自适应?	https://github.com/Sogrey/AI-QA/issues/492		RAG增强检索				
+embedding 模型选型和维度怎么来的?	https://github.com/Sogrey/AI-QA/issues/493		RAG增强检索				
+rerank用没用?怎么融合 BM25和dense 检索?	https://github.com/Sogrey/AI-QA/issues/494		RAG增强检索				
+如果想要在某个模型基础上做全参数微调，究竟需要多少显存？	https://github.com/Sogrey/AI-QA/issues/515		模型微调				
+为什么SFT之后感觉LLM傻了?	https://github.com/Sogrey/AI-QA/issues/516		模型微调				
+SFT 指令微调数据如何构建?	https://github.com/Sogrey/AI-QA/issues/517		模型微调				
+领域模型Continue PreTrain 数据选取？	https://github.com/Sogrey/AI-QA/issues/518		模型微调				
+领域数据训练后，通用能力往往会有所下降，如何缓解模型遗忘通用能力？	https://github.com/Sogrey/AI-QA/issues/519		模型微调				
+领域模型Continue PreTrain ，如何让模型在预训练过程中就学习到更多的知识？	https://github.com/Sogrey/AI-QA/issues/520		模型微调				
+进行SFT操作的时候，基座模型选用Chat还是Base?	https://github.com/Sogrey/AI-QA/issues/521		模型微调				
+领域模型微调指令&数据输入格式要求？	https://github.com/Sogrey/AI-QA/issues/522		模型微调				
+领域模型微调领域评测集构建？	https://github.com/Sogrey/AI-QA/issues/523		模型微调				
+领域模型词表扩增是不是有必要的？	https://github.com/Sogrey/AI-QA/issues/524		模型微调				
+如何训练自己的大模型？	https://github.com/Sogrey/AI-QA/issues/525		模型微调				
+训练中文大模型有啥经验？	https://github.com/Sogrey/AI-QA/issues/526		模型微调				
+指令微调的好处？	https://github.com/Sogrey/AI-QA/issues/527		模型微调				
+预训练和微调哪个阶段注入知识的？	https://github.com/Sogrey/AI-QA/issues/528		模型微调				
+想让模型学习某个领域或行业的知识，是应该预训练还是应该微调？	https://github.com/Sogrey/AI-QA/issues/529		模型微调				
+多轮对话任务如何微调模型？	https://github.com/Sogrey/AI-QA/issues/530		模型微调				
+微调后的模型出现能力劣化，灾难性遗忘是怎么回事？	https://github.com/Sogrey/AI-QA/issues/531		模型微调				
+微调模型需要多大显存？	https://github.com/Sogrey/AI-QA/issues/532		模型微调				
+大模型LLM进行SFT操作的时候在学习什么？	https://github.com/Sogrey/AI-QA/issues/533		模型微调				
+预训练和SFT操作有什么不同	https://github.com/Sogrey/AI-QA/issues/534		模型微调				
+样本量规模增大，训练出现OOM错	https://github.com/Sogrey/AI-QA/issues/535		模型微调				
+大模型LLM进行SFT 如何对样本进行优化？	https://github.com/Sogrey/AI-QA/issues/536		模型微调				
+模型参数迭代实验	https://github.com/Sogrey/AI-QA/issues/537		模型微调				
+微调大模型的一些建议	https://github.com/Sogrey/AI-QA/issues/538		模型微调				
+微调大模型时，如果 batch size 设置太小会出现什么问题？	https://github.com/Sogrey/AI-QA/issues/539		模型微调				
+微调大模型时，如果 batch size 设置太大会出现什么问题？	https://github.com/Sogrey/AI-QA/issues/540		模型微调				
+微调大模型时, batch size 如何设置问题？	https://github.com/Sogrey/AI-QA/issues/541		模型微调				
+微调大模型时, 优化器如何选择？	https://github.com/Sogrey/AI-QA/issues/542		模型微调				
+哪些因素会影响内存使用？	https://github.com/Sogrey/AI-QA/issues/543		模型微调				
+进行领域大模型预训练应用哪些数据集比较好？	https://github.com/Sogrey/AI-QA/issues/544		模型微调				
+用于大模型微调的数据集如何构建？	https://github.com/Sogrey/AI-QA/issues/545		模型微调				
+大模型训练loss突刺原因和解决办法	https://github.com/Sogrey/AI-QA/issues/546		模型微调				
+大模型训练loss突刺是什么？	https://github.com/Sogrey/AI-QA/issues/547		模型微调				
+为什么大模型训练会出现loss突刺？	https://github.com/Sogrey/AI-QA/issues/548		模型微调				
+大模型训练loss突刺如何解决？	https://github.com/Sogrey/AI-QA/issues/549		模型微调				
+什么是大模型（LLMs）agent？	https://github.com/Sogrey/AI-QA/issues/550		AI Agent				
+大模型（LLMs）agent 有哪些部分组成？	https://github.com/Sogrey/AI-QA/issues/551		AI Agent				
+大模型（LLMs）agent 主要利用了大模型哪些能力？	https://github.com/Sogrey/AI-QA/issues/552		AI Agent				
+结合代码讲解大模型（LLMs）agent 思路？	https://github.com/Sogrey/AI-QA/issues/553		AI Agent				
+如何给LLM注入领域知识？	https://github.com/Sogrey/AI-QA/issues/554		AI Agent				
+常见LLM Agent框架或者应用有哪些？	https://github.com/Sogrey/AI-QA/issues/555		AI Agent				
+最近关注的论文，多模态视觉大模型(CLIP,DALLE)？	https://github.com/Sogrey/AI-QA/issues/556		多模态				
+blip2的架构，优势和之前多模态模型的区别？	https://github.com/Sogrey/AI-QA/issues/557		多模态				
+多模态融合后，怎样知道最终结果受哪种模态影响更大？	https://github.com/Sogrey/AI-QA/issues/558		多模态				
+多模态中常见的SOTA模型有哪些？	https://github.com/Sogrey/AI-QA/issues/559		多模态				
+介绍一下stable diffusion的原理？	https://github.com/Sogrey/AI-QA/issues/560		多模态				
